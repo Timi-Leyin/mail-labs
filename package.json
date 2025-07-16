@@ -1,5 +1,5 @@
 {
-  "name": "mail-labs",
+  "name": "@mail-labs",
   "private": true,
   "scripts": {
     "build": "turbo run build",
