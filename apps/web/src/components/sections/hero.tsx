@@ -41,7 +41,7 @@ const Hero = () => {
                 boxShadow: "0 4px 20px var(--landing-accent-dim)",
               }}
             >
-              <Link href="/editor">
+              <Link href="/get-started">
                 Get started free
                 <ArrowRight className="ml-1 size-4" />
               </Link>

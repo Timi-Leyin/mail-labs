@@ -103,10 +103,10 @@ export default function MainHeader() {
         <div className="flex items-center gap-4">
           <div className="flex items-center gap-2">
             <Button asChild variant="ghost" size="sm" className="text-sm text-white/80 hover:text-white hover:bg-white/10">
-              <a href="#">Sign In</a>
+              <a href="/get-started">Sign In</a>
             </Button>
             <Button asChild size="sm" className="text-sm text-black hover:opacity-95 transition-opacity" style={{ backgroundColor: 'var(--landing-accent)', boxShadow: '0 4px 14px var(--landing-accent-dim)' }}>
-              <a href="/editor">Get Started</a>
+              <a href="/get-started">Get Started</a>
             </Button>
           </div>
         </div>
