@@ -16,22 +16,21 @@ import UserMenu from "../shared/navbar-components/user-menu";
 
 // Navigation links array to be used in both desktop and mobile menus
 const navigationLinks = [
-  { href: "#", label: "Home", active: true },
-  { href: "#", label: "Features" },
+  { href: "/", label: "Home", active: true },
+  { href: "/#features", label: "Features" },
   { href: "#", label: "Pricing" },
 ];
 
 export default function MainHeader() {
   return (
-    <header className="border-ba absolute top-4 z-10 w-full left-0 px-4 md:px-6">
-      <div className="flex h-16 bg-white/2 p-4 px-8 my-3 rounded-2xl backdrop-blur-2xl container mx-auto items-center justify-between gap-4">
+    <header className="sticky top-0 z-50 w-full left-0 px-4 md:px-6 pt-4 pb-2">
+      <div className="flex h-16 border border-[var(--landing-border)] bg-black/40 p-4 px-8 my-0 rounded-2xl backdrop-blur-2xl container mx-auto max-w-6xl items-center justify-between gap-4">
         {/* Left side */}
         <div className="flex items-center gap-2">
-          {/* Mobile menu trigger */}
           <Popover>
             <PopoverTrigger asChild>
               <Button
-                className="group size-8 md:hidden"
+                className="group size-8 md:hidden text-white hover:bg-white/10"
                 variant="ghost"
                 size="icon"
               >
@@ -62,14 +61,14 @@ export default function MainHeader() {
                 </svg>
               </Button>
             </PopoverTrigger>
-            <PopoverContent align="start" className="w-36 p-1 md:hidden">
+            <PopoverContent align="start" className="w-36 p-1 md:hidden border-[var(--landing-border)] bg-[var(--landing-bg-elevated)]">
               <NavigationMenu className="max-w-none *:w-full">
                 <NavigationMenuList className="flex-col items-start gap-0 md:gap-2">
                   {navigationLinks.map((link, index) => (
                     <NavigationMenuItem key={index} className="w-full">
                       <NavigationMenuLink
                         href={link.href}
-                        className="py-1.5"
+                        className="py-1.5 text-white/80 hover:text-[var(--landing-accent)]"
                         active={link.active}
                       >
                         {link.label}
@@ -80,12 +79,10 @@ export default function MainHeader() {
               </NavigationMenu>
             </PopoverContent>
           </Popover>
-          {/* Main nav */}
           <div className="flex items-center gap-6">
-            <a href="#" className="text-primary hover:text-primary/90">
+            <a href="/" className="text-white hover:text-[var(--landing-accent)] transition-colors">
               <Logo />
             </a>
-            {/* Navigation menu */}
             <NavigationMenu className="max-md:hidden">
               <NavigationMenuList className="gap-2">
                 {navigationLinks.map((link, index) => (
@@ -93,7 +90,7 @@ export default function MainHeader() {
                     <NavigationMenuLink
                       active={link.active}
                       href={link.href}
-                      className="text-muted-foreground hover:text-primary py-1.5 font-medium"
+                      className="text-white/80 hover:text-[var(--landing-accent)] py-1.5 font-medium transition-colors"
                     >
                       {link.label}
                     </NavigationMenuLink>
@@ -103,15 +100,13 @@ export default function MainHeader() {
             </NavigationMenu>
           </div>
         </div>
-        {/* Right side */}
-        <div className="flex  items-center gap-4">
-          {/* <ModeToggle /> */}
+        <div className="flex items-center gap-4">
           <div className="flex items-center gap-2">
-            <Button asChild variant="ghost" size="sm" className="text-sm">
+            <Button asChild variant="ghost" size="sm" className="text-sm text-white/80 hover:text-white hover:bg-white/10">
               <a href="#">Sign In</a>
             </Button>
-            <Button asChild size="sm" variant={"secondary"} className="text-sm">
-              <a href="#">Get Started</a>
+            <Button asChild size="sm" className="text-sm text-black hover:opacity-95 transition-opacity" style={{ backgroundColor: 'var(--landing-accent)', boxShadow: '0 4px 14px var(--landing-accent-dim)' }}>
+              <a href="/editor">Get Started</a>
             </Button>
           </div>
         </div>

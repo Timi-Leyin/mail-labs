@@ -1,19 +1,21 @@
 "use client";
+
 import Footer from "@/components/sections/footer";
-// import { Footer } from "@/components/sections/footer";
-import MainHeader, { LoggedInHeader } from "@/components/sections/header";
+import MainHeader from "@/components/sections/header";
 import Hero from "@/components/sections/hero";
-import React from "react";
+import Features from "@/components/sections/features";
+import UseCases from "@/components/sections/use-cases";
+import FinalCta from "@/components/sections/final-cta";
 
-const Page = () => {
+export default function Page() {
   return (
-   <main>
-    <MainHeader />
-    {/* <LoggedInHeader /> */}
-    <Hero />
-    <Footer />
-   </main>
+    <main className="landing-page">
+      <MainHeader />
+      <Hero />
+      <Features />
+      <UseCases />
+      <FinalCta />
+      <Footer />
+    </main>
   );
-};
-
-export default Page;
+}
