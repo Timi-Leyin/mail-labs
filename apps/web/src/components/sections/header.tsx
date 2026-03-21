@@ -18,6 +18,7 @@ import UserMenu from "../shared/navbar-components/user-menu";
 const navigationLinks = [
   { href: "/", label: "Home", active: true },
   { href: "/#features", label: "Features" },
+  { href: "/templates", label: "Templates" },
   { href: "#", label: "Pricing" },
 ];
 

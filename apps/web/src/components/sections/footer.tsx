@@ -10,13 +10,13 @@ const footerLinks = {
   product: [
     { label: "Features", href: "#features" },
     { label: "Pricing", href: "#" },
-    { label: "Templates", href: "#" },
+    { label: "Templates", href: "/templates" },
     { label: "Changelog", href: "#" },
   ],
   resource: [
     { label: "Docs", href: "#" },
     { label: "Help", href: "#" },
-    { label: "Templates", href: "#" },
+    { label: "Templates", href: "/templates" },
     { label: "Changelog", href: "#" },
   ],
   legal: [
